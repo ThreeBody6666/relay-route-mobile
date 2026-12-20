@@ -116,11 +116,19 @@ RR_TEST_DIR=$(mktemp -d /tmp/magpie-tests.XXXXXX)
 
 ## 上游版本与许可证
 
+- Magpie 原作者：yetone — https://github.com/yetone/magpie
 - Magpie 源码：https://github.com/yetone/magpie
 - 固定发行版本：https://github.com/yetone/magpie-releases/releases/tag/v0.1.6858
+- Bun 作者：Oven 团队 — https://github.com/oven-sh/bun
 - Bun 固定版本：https://github.com/oven-sh/bun/releases/tag/bun-v1.4.2
 - Android 来源及校验：`runtime/android/manifest.json`
 - Linux 来源及校验：`runtime/linux-manifest.json`
 - 许可证：`runtime/android/licenses/`；同样会随 APK 打包。
 
 本项目是本地 Android 包装与适配，不是上游官方 Android GUI 发行版。插件测试使用明确标识的本地 fixture，不表示已经测试所有社区插件或登录过任何真实订阅账号。
+
+## 致谢
+
+- 感谢 **yetone** 创作并开源 Magpie。
+- 感谢 **Oven** 团队开发 Bun。
+- 本项目保留并分发上游 MIT 许可证与第三方声明；Android 包装层代码采用 MIT 许可证。
