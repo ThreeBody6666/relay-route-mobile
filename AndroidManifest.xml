@@ -1,0 +1,42 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.relayroute.mobile" android:versionCode="2" android:versionName="0.1.6858-mobile.1">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="33" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <application
+      android:allowBackup="false"
+      android:extractNativeLibs="true"
+      android:usesCleartextTraffic="true"
+      android:icon="@mipmap/ic_launcher"
+      android:roundIcon="@mipmap/ic_launcher"
+      android:label="Magpie 手机端"
+      android:theme="@style/AppTheme"
+      android:hardwareAccelerated="true">
+    <activity
+        android:name="io.relayroute.mobile.MainActivity"
+        android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode"
+        android:exported="true"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="io.relayroute.mobile" android:host="oauth" />
+      </intent-filter>
+    </activity>
+    <service
+        android:name="io.relayroute.mobile.MagpieService"
+        android:exported="false" />
+    <service
+        android:name="io.relayroute.mobile.GatewayService"
+        android:exported="false" />
+  </application>
+</manifest>

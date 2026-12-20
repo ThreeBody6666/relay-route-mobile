@@ -1,0 +1,44 @@
+{
+  "version": "0.1.6858",
+  "abi": "arm64-v8a",
+  "files": [
+    {
+      "path": "lib/arm64-v8a/libmagpie.so",
+      "sha256": "0e172b40b228f5227a0c61d62d6870517100c6bc13854faa486d514919a47891",
+      "sourceUrl": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6858/magpie-cli-android-arm64",
+      "version": "v0.1.6858",
+      "bytes": 106692904,
+      "downloadSha256": "0e172b40b228f5227a0c61d62d6870517100c6bc13854faa486d514919a47891",
+      "downloadBytes": 106692904
+    },
+    {
+      "path": "lib/arm64-v8a/libbun.so",
+      "sha256": "f2970336bfccf36e4e8a408b25c627122f210e941672f184198c31f4dbd377a0",
+      "sourceUrl": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.2/bun-linux-aarch64-android.zip",
+      "version": "1.4.2",
+      "bytes": 86800440,
+      "downloadSha256": "a1c7e2983f1bb65146beb256a4d72449f23042412bc2cf278aa6397ba27e0274",
+      "downloadBytes": 35154316
+    }
+  ],
+  "licenses": [
+    "licenses/bun-LICENSE.md",
+    "licenses/magpie-LICENSE.txt",
+    "licenses/magpie-THIRD_PARTY_NOTICES.txt"
+  ],
+  "verification": {
+    "elfClass": "ELF64",
+    "machine": "AArch64",
+    "interpreter": "/system/bin/linker64",
+    "nativeLibraryDirRequired": true,
+    "magpieNeeded": [],
+    "bunNeeded": [
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "termuxPrefixOccurrences": 0,
+    "prootDirectVersionCommandsPassed": true,
+    "apkSandboxValidated": false
+  }
+}

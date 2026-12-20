@@ -1,0 +1,21 @@
+{
+  "version": "0.1.6858",
+  "platform": "linux-arm64",
+  "files": [
+    {
+      "name": "magpie",
+      "path": "bin/magpie-0.1.6858",
+      "version": "0.1.6858",
+      "sha256": "14383aa3df9e14b5dbbe1b23a5b728faad7581205c7a4b8c0820c7397ba7ce2c",
+      "sourceUrl": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6858/magpie-cli-linux-arm64"
+    },
+    {
+      "name": "bun",
+      "path": "bin/bun-1.4.2",
+      "version": "1.4.2",
+      "sha256": "616f267a34278ff5ac282df37ffdfba1d7141f4f6926bca99af2cd6ef3ad32b1",
+      "archiveSha256": "54328bbc2d9c8e0c9f892c544d66c57a83b84139e34909e5ee81758f1ac8fda7",
+      "sourceUrl": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.2/bun-linux-aarch64.zip"
+    }
+  ]
+}

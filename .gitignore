@@ -1,0 +1,11 @@
+build/
+*.apk
+*.apk.idsig
+.signing/
+__pycache__/
+*.pyc
+artifacts/*.apk
+runtime/bin/
+runtime/downloads/
+runtime/android/lib/
+runtime/linux-state/
